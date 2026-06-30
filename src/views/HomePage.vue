@@ -2,7 +2,7 @@
   <ion-page>
     <ion-header :translucent="true">
       <ion-toolbar>
-        <ion-title>Blank</ion-title>
+        <ion-title>3BANK</ion-title>
       </ion-toolbar>
     </ion-header>
 
@@ -14,8 +14,8 @@
       </ion-header>
 
       <div id="container">
-        <strong>Ready to create an app?</strong>
-        <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+        <strong>Bora aglomerar?</strong>
+        <p>PI legal</p>
       </div>
     </ion-content>
   </ion-page>
@@ -26,6 +26,8 @@ import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar } from '@ionic/vue
 </script>
 
 <style scoped>
+
+
 #container {
   text-align: center;
   
