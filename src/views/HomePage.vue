@@ -2,7 +2,9 @@
   <ion-page>
     <ion-header :translucent="true">
       <ion-toolbar>
-        <ion-title>3BANK</ion-title>
+         <ion-icon size="large" slot="start" :icon="personCircle"></ion-icon> 
+         <h4>Bem vindo(a), {{ nome }}</h4>
+        <ion-title slot="end"> 3BANK</ion-title>
       </ion-toolbar>
     </ion-header>
 
@@ -14,23 +16,47 @@
       </ion-header>
 
       <div id="container">
-        <strong>Bora aglomerar?</strong>
-        <p>PI legal</p>
+    
       </div>
     </ion-content>
   </ion-page>
 </template>
 
 <script setup lang="ts">
-import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar } from '@ionic/vue';
+import { IonContent, IonIcon, IonHeader, IonPage, IonTitle, IonToolbar } from '@ionic/vue';
+import { personCircle } from 'ionicons/icons';
+
+
+
+const nome = '';
 </script>
 
 <style scoped>
 
 
+ion-toolbar {
+ --background: rgb(248, 239, 243);
+}
+
+h4 {
+  font-size: 16px;
+  margin-left: 10px;
+  color:rgb(107, 104, 104);
+}
+
+ion-icon {
+  color: var(--ion-color-primary-shade);
+   --ionicon-stroke-width: 50px;
+  margin-left: 20px;
+}
+
+ion-title {
+   font-weight: bold;
+   color: var(--ion-color-primary-shade);
+   }
+
 #container {
   text-align: center;
-  
   position: absolute;
   left: 0;
   right: 0;
